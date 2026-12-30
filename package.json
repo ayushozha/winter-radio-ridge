@@ -1,0 +1,17 @@
+{
+  "name": "winter-radio-ridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Run a three-scene mystery about a radio that broadcasts tomorrow’s news. Choose the next location together and read the clues aloud.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/radio-ridge/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/radio-ridge/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py radio-ridge"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
